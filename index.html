@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFrame - Photography School</title>
+    
+    <link rel="icon" type="image/png" href="./assets/favicon-sKcpIt2o.png" />
+    
+    <script type="module" crossorigin src="./commonHelpers.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-g-yo6p0g.css">
+  </head>
+  <body>
+    <header class="header-section">
+  <div class="container header-container">
+    <nav class="header-nav">
+      <a href="#">
+        <svg class="nav-logo-icon" width="123" height="16">
+          <use href="./assets/icons-CU23zrBB.svg#icon-logo"></use>
+        </svg>
+      </a>
+
+      <ul class="sidebar">
+        <li class="mobil-close" onclick="hideSideBar()">
+          <img
+            class="menu-wrap-img"
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEISURBVHgB7ZbBDYMwDEVdOMEJwUIZhU0aNmCkdgNW6AJwhAuithSkVkqC7fTWPClqCTH/EZEAQCaTidB1XU8NlCTVU2HbtodrdxBCNWd9TKIIndj3/fPQSiTcWBu41hdl6MS2bVNVVTf8a1yXwWNY1/UJgnBkWJZlBKkAgWEPiYQvfJ5nG4mIC0gkNOEsAY6ENpwtEJPAZrThxA2E4N1a/AmtCFE4wZ6BE89MqMOJAnQczL5LxDPgeeBOWPtEkoDvacdGgUYrwRYILTXpZqUSuFrnKRKXAtxNRitR/iI8RSIo4N7hIzc8JlHX9Qv7J9947veAaJNxY4fAtfg0TdNTAyWp9ZnMf/AGkty7+MtRZ7kAAAAASUVORK5CYII="
+            alt="menu-wrap-close-img"
+            width="32"
+            height="32"
+          />
+        </li>
+        <li>
+          <a href="#about-us">ABOUT US</a>
+        </li>
+        <li>
+          <a href="#our-courses">OUR COURSES</a>
+        </li>
+        <li>
+          <a href="#our-mentors">OUR MENTORS</a>
+        </li>
+        <li>
+          <a href="#reviews">REVIEWS</a>
+        </li>
+        <li>
+          <a href="#contacts">CONTACTS</a>
+        </li>
+        <li>
+          <img
+            class="menu-camera-div-image"
+            srcset="./assets/menu-camera@x2-CZsBW2Do.png"
+            src="./assets/menu-camera-0qjW01Pa.png"
+            alt="menu_camera"
+            width="476"
+            height="480"
+          />
+        </li>
+      </ul>
+
+      <ul class="nav-ul">
+        <li class="nav-li hideOnMobile">
+          <a class="nav-li-a" href="#about-us">ABOUT US</a>
+        </li>
+        <li class="nav-li hideOnMobile">
+          <a class="nav-li-a" href="#our-courses">OUR COURSES</a>
+        </li>
+        <li class="nav-li hideOnMobile">
+          <a class="nav-li-a" href="#our-mentors">OUR MENTORS</a>
+        </li>
+        <li class="nav-li hideOnMobile">
+          <a class="nav-li-a" href="#reviews">REVIEWS</a>
+        </li>
+        <li class="nav-li hideOnMobile">
+          <a class="nav-li-a" href="#contacts">CONTACTS</a>
+        </li>
+        <li class="nav-li">
+          <a href="#sign-up">
+            <svg class="nav-cam-icon" width="16" height="16">
+              <use href="./assets/icons-CU23zrBB.svg#icon-camera"></use>
+            </svg>
+          </a>
+        </li>
+        <li onclick="showSideBar()" class="nav-li burger-button">
+          <svg class="nav-burger-icon" width="32" height="22">
+            <use href="./assets/icons-CU23zrBB.svg#icon-nav-burger"></use>
+          </svg>
+        </li>
+      </ul>
+    </nav>
+
+    <a href="#signup" class="header-sign-up-button">SIGN UP</a>
+
+    <!-- <img
+      class="menu-wrap-img"
+      src="./images/x.png"
+      alt="menu-wrap-close-img"
+      width="32"
+      height="32"
+    /> -->
+
+    <!-- <img
+      class="menu-camera-div-image"
+      srcset="./images/menu-camera@x2.png"
+      src="./images/menu-camera.png"
+      alt="menu_camera"
+      width="476"
+      height="480"
+    /> -->
+  </div>
+</header>
+
+    <main>
+      <section class="hero-section">
+  <div class="hero-div">
+    
+    <div class="hero-content">
+      <h1 class="hero-main-title-h1">
+        Discover the <span class="hero-main-title-span">magic</span> of photography in our school
+      </h1>
+      
+      <p class="hero-paragraph">
+        Our photography school offers an unforgettable journey, where you can learn the basics of composition, master technical skills, translate your unique ideas.
+      </p>
+
+      <div class="hero-reviews-container">
+        
+        <a href="#reviews" class="hero-students-link-container">
+          <div class="image-arrow-div">
+            <img src="./assets/HappyStudents-Cye6-sVC.jpg" alt="Students" style="border-radius: 50%; width: 44px; height: 44px; object-fit: cover;">
+          </div>
+          <div class="hero-students-link">
+             <span class="hero-students-text">Our happy students</span>
+             <div class="image-arrow">
+               <svg width="18" height="12" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.5 1.5L17 6M17 6L12.5 10.5M17 6H1" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+               </svg>
+             </div>
+          </div>
+        </a>
+
+        <div class="hero-text-number">
+           <div style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; margin-right: 10px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="#BEA69E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+           </div>
+           
+           <div class="hero-h6-h4-container">
+              <span class="hero-text">Reviews</span>
+              <span class="hero-number">+1500</span>
+           </div>
+        </div>
+
+      </div>
+    </div>
+
+    <img 
+      src="./assets/Photographer-CjWjWo2V.jpg" 
+      srcset="./assets/Photographer-CjWjWo2V.jpg 1x, ./assets/photographer@x2-DQplDLm7.jpg 2x" 
+      alt="Photographer holding a camera" 
+      class="read"
+    />
+    
+  </div>
+</section>
+      
+      <section class="advertisement">
+    <div class="advertisement-paragh">
+        <h2 class="master-skills">Master <span class="your-photography">your photography</span>  skills with us!</h2>
+        <h2 class="master-skills">Master <span class="your-photography">your photography</span>  skills with us!</h2>
+    </div>
+</section>
+
+<section id="about-us" class="about_us">
+    <div class="about_us_container">
+        <h3 class="about">About <span class="us">Us</span></h3>
+        <div class="about_us_detail">
+            <img class="camera_rectangle" src="./assets/Rectangle_6-C0jVVvzd.jpg" alt="camera" >
+            <div class="about_us_paragh">
+                <p class="photography_indiction need_fix_width">
+                    Our photography school is designed to teach you everything you need to know about this magical art. 
+                    Regardless of your experience or skill level, we offer a wide range of courses to suit your needs and interests. 
+                    Our teaching team consists of experienced photographers who have many years of experience in this field. 
+                    They strive not only to share their knowledge, but also to inspire you to develop and express your unique creativity.
+                </p>
+                <p class="photography_indiction">
+                    Our courses cover a wide range of topics, from the basics of photography and equipment use to professional 
+                    image processing and creating impressive compositions. You will have the opportunity to learn the technical aspects 
+                    of photography, discover your own style and develop your own visual language.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+      
+      <section id="our-courses" class="our-courses">
+  <div class="container">
+    <div class="title-course">
+      <h2 class="title-our">Our <span class="title-courses">Courses</span></h2>
+      <p class="courses-info">
+        At our photography school, we offer a variety of courses that cover all
+        aspects of this fascinating art. Regardless of your experience or skill
+        level, we have courses to suit your needs and goals.
+      </p>
+    </div>
+    <ol class="course-cards">
+      <li class="card">
+        <div>
+          <div class="card-link">
+            <p class="card-number">01</p>
+            <a href="#sign-up" class="north-east">
+              <svg class="arrow-icon" width="20" height="20">
+                <use href="./assets/arrow-icon-DQGfPVxC.svg#icon-arrow"></use>
+              </svg>
+            </a>
+          </div>
+
+          <h3 class="card-title">Basics of photography</h3>
+        </div>
+
+        <p class="card-info">
+          During this course, you will be able to familiarize yourself with
+          different types of cameras, learn the basics of composition.
+        </p>
+      </li>
+      <li class="card">
+        <div>
+          <div class="card-link">
+            <p class="card-number">02</p>
+            <a href="#sign-up" class="north-east">
+              <svg class="arrow-icon" width="20" height="20">
+                <use href="./assets/arrow-icon-DQGfPVxC.svg#icon-arrow"></use>
+              </svg>
+            </a>
+          </div>
+          <h3 class="card-title">Landscape photography</h3>
+        </div>
+
+        <p class="card-info">
+          In this course, you'll learn how to choose the right angles, frame
+          landscapes, and create depth and perspective in your images.
+        </p>
+      </li>
+      <li class="card">
+         <div>
+          <div class="card-link">
+            <p class="card-number">03</p>
+            <a href="#sign-up" class="north-east">
+              <svg class="arrow-icon" width="20" height="20">
+                <use href="./assets/arrow-icon-DQGfPVxC.svg#icon-arrow"></use>
+              </svg>
+            </a>
+          </div>
+          <h3 class="card-title">Portrait photography</h3>
+        </div>
+
+        <p class="card-info">
+          During this course, you will learn to choose the right lighting,
+          reproduce the mood and expressions on the faces of the models.
+        </p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+      
+      <section id="mentors" class="mentors-section">
+  <div class="container">
+    <h2 class="section-heading">OUR MENTORS</h2>
+    <ul class="mentors-grid">
+      <li class="mentor-item">
+        <div class="mentor-pic">
+          <img src="./assets/boy-1-C6AlbtOu.jpg" alt="John">
+        </div>
+        <h3 class="m-name">John Doe</h3>
+        <p class="m-job">Photographer</p>
+      </li>
+      <li class="mentor-item">
+        <div class="mentor-pic">
+           <img src="./assets/girl-1-SVKgLIoK.jpg" alt="Jane">
+        </div>
+        <h3 class="m-name">Jane Smith</h3>
+        <p class="m-job">Art Director</p>
+      </li>
+      <li class="mentor-item">
+        <div class="mentor-pic">
+           <img src="./assets/boy-2-CBTrZDtk.jpg" alt="Mike">
+        </div>
+        <h3 class="m-name">Mike Brown</h3>
+        <p class="m-job">Retoucher</p>
+      </li>
+      <li class="mentor-item">
+        <div class="mentor-pic">
+           <img src="./assets/boy-1-C6AlbtOu.jpg" alt="David">
+        </div>
+        <h3 class="m-name">David Lee</h3>
+        <p class="m-job">Editor</p>
+      </li>
+    </ul>
+  </div>
+</section>
+      
+      <section id="reviews" class="reviews-section">
+  <div class="container">
+    <h2 class="section-heading">Reviews</h2>
+
+    <ul class="reviews-list">
+      
+      <li class="review-card">
+        <div class="review-header">
+          <div class="user-info">
+            <img 
+              src="./assets/boy-1-C6AlbtOu.jpg" 
+              srcset="./assets/boy-1-C6AlbtOu.jpg 1x, ./assets/boy-1-C6AlbtOu.jpg 2x" 
+              alt="Abraham Baker" 
+              class="review-avatar" 
+              loading="lazy"
+            />
+            <div class="user-details">
+              <h3 class="review-author">Abraham Baker</h3>
+              <span class="review-status">Student</span>
+            </div>
+          </div>
+          <div class="review-stars">
+             ★★★★★
+          </div>
+        </div>
+        <p class="review-text">
+          I am very pleased that I decided to enroll in photography school. The teachers turned out to be very talented and experienced professionals who share their knowledge and are dedicated to their work. I was able to expand my skills and discover my own style.
+        </p>
+      </li>
+
+      <li class="review-card">
+        <div class="review-header">
+          <div class="user-info">
+            <img 
+              src="./assets/girl-1-SVKgLIoK.jpg" 
+              srcset="./assets/girl-1-SVKgLIoK.jpg 1x, ./assets/girl-1-SVKgLIoK.jpg 2x" 
+              alt="Amanda Lowery" 
+              class="review-avatar" 
+              loading="lazy"
+            />
+            <div class="user-details">
+              <h3 class="review-author">Amanda Lowery</h3>
+              <span class="review-status">Student</span>
+            </div>
+          </div>
+          <div class="review-stars">
+             ★★★★★
+          </div>
+        </div>
+        <p class="review-text">
+          The courses at the photography school exceeded all my expectations. I gained not only technical knowledge, but also inspiration and motivation to reach new heights in my creativity. Hands-on classes and workshops helped me understand different styles of photography.
+        </p>
+      </li>
+
+    </ul>
+  </div>
+</section>
+      
+      <section id="signup" class="sign-up-section">
+  <div class="container sign-up-container">
+    <div class="sign-up-wrapper">
+      <h2 class="sign-up-header">Sign <span>Up</span></h2>
+      <p class="sign-up-text">
+        Please use the form below to contact us. Enter your name, email, and message and we'll get back to you shortly.
+      </p>
+
+      <form class="sign-up-form">
+        <label class="visually-hidden" for="name">Name</label>
+        <input
+          class="sign-up-input form-elements-markup"
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+          pattern="[A-Za-z\s]{2,}"
+          title="Name must contain at least 2 letters"
+        />
+
+        <label class="visually-hidden" for="email">Email</label>
+        <input
+          class="sign-up-input form-elements-markup"
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+        />
+
+        <label class="visually-hidden" for="message">Message</label>
+        <textarea
+          class="sign-up-textarea form-elements-markup"
+          id="message"
+          name="message"
+          placeholder="Message"
+          rows="4"
+        ></textarea>
+
+        <button type="submit" class="sign-up-btn">Send</button>
+      </form>
+
+      <p class="sign-up-privacy-text">
+        By clicking on "Send" button, you agree to our
+        <a href="#" class="privacy-policy-link">Privacy Policy</a>, and allow
+        Promodo to use this information for marketing purposes.
+      </p>
+    </div>
+
+    <div class="photos-container">
+      <div class="signup-visuals photo-small-wrapper">
+         </div>
+
+      <div class="shape-large photo-large-wrapper">
+         </div>
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer-container">
+    
+    <div class="footer-col footer-left">
+      <a href="./index.html" class="footer-logo">Focus.Frame</a>
+      
+      <address class="footer-address">
+        <a href="tel:+390965438912" class="footer-phone">+39 096 543 8912</a>
+        <p class="footer-location">
+          1678 S. Pioneer Road Salt Lake City UT 84104
+        </p>
+      </address>
+
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Public Offering Agreement</a>
+      </div>
+    </div>
+
+    <div class="footer-col footer-center">
+      <ul class="social-links">
+        <li><a href="https://www.instagram.com/goit.turkiye/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+        <li><a href="https://m.youtube.com/@GoITTurkey" target="_blank" rel="noopener">YOUTUBE</a></li>
+        <li><a href="https://www.facebook.com/people/GOIT-T%C3%BCrkiye/61558036560161/" target="_blank" rel="noopener">FACEBOOK</a></li>
+      </ul>
+
+      <ul class="footer-nav-links">
+        <li><a href="#about">ABOUT US</a></li>
+        <li><a href="#courses">OUR COURSES</a></li>
+        <li><a href="#mentors">OUR MENTORS</a></li>
+        <li><a href="#reviews">REVIEWS</a></li>
+        <li><a href="#contacts">CONTACTS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-right">
+      <form class="subscribe-form">
+        <input type="email" placeholder=" " required class="subscribe-input" />
+        <button type="submit" class="subscribe-btn">Go</button>
+      </form>
+
+      <div class="footer-copyright">
+        <p>2024 Focus Frame</p>
+        <p>© All rights reserved</p>
+      </div>
+    </div>
+
+  </div>
+</footer>
+    
+  </body>
+</html>
