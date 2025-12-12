@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFrame - Photography School</title>
+    
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <load src="./partials/header.html" />
+
+    <main>
+      <load src="./partials/main-section.html" />
+      
+      <load src="./partials/section1.html" />
+      
+      <load src="./partials/section2.html" />
+      
+      <load src="./partials/section3.html" />
+      
+      <load src="./partials/section4.html" />
+      
+      <load src="./partials/signup.html" />
+    </main>
+
+    <load src="./partials/footer.html" />
+    
+    <script type="module">
+      // (Önceki JS kodunun aynısı buraya gelecek)
+      const menuBtn = document.querySelector('.menu-btn');
+      const mobileMenu = document.querySelector('.mobile-menu');
+      const closeBtn = document.querySelector('.close-menu-btn');
+      const menuLinks = document.querySelectorAll('.mobile-menu-link');
+
+      function toggleMenu() {
+        if(mobileMenu) mobileMenu.classList.toggle('is-open');
+        document.body.classList.toggle('no-scroll');
+      }
+
+      if(menuBtn) menuBtn.addEventListener('click', toggleMenu);
+      if(closeBtn) closeBtn.addEventListener('click', toggleMenu);
+      
+      menuLinks.forEach(link => {
+        link.addEventListener('click', toggleMenu);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+.reviews-section {
+  padding: 100px 0;
+  background-color: var(--black);
+}
+
+.section-heading {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* --- KART TASARIMI --- */
+.review-card {
+  background-color: var(--gray); /* #1d1d1d */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- KART BAŞLIĞI (Avatar, İsim, Yıldız) --- */
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.review-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.review-author {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.review-status {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.4); /* Soluk "Student" yazısı */
+}
+
+/* Yıldızlar */
+.review-stars {
+  color: var(--brown); /* #BEA69E - Kahverengi/Turuncu ton */
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+/* --- YORUM METNİ --- */
+.review-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.6); /* Okunabilir gri metin */
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+  .reviews-list {
+    flex-direction: row; /* Tablet ve üstünde yan yana */
+  }
+  
+  .review-card {
+    width: calc(50% - 12px); /* İki sütun */
+  }
+}
+
+@media (min-width: 1280px) {
+  .review-card {
+    padding: 40px; /* Desktopta daha geniş iç boşluk */
+  }
+}

@@ -1,0 +1,60 @@
+<section id="signup" class="sign-up-section">
+  <div class="container sign-up-container">
+    <div class="sign-up-wrapper">
+      <h2 class="sign-up-header">Sign <span>Up</span></h2>
+      <p class="sign-up-text">
+        Please use the form below to contact us. Enter your name, email, and message and we'll get back to you shortly.
+      </p>
+
+      <form class="sign-up-form">
+        <label class="visually-hidden" for="name">Name</label>
+        <input
+          class="sign-up-input form-elements-markup"
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+          pattern="[A-Za-z\s]{2,}"
+          title="Name must contain at least 2 letters"
+        />
+
+        <label class="visually-hidden" for="email">Email</label>
+        <input
+          class="sign-up-input form-elements-markup"
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+        />
+
+        <label class="visually-hidden" for="message">Message</label>
+        <textarea
+          class="sign-up-textarea form-elements-markup"
+          id="message"
+          name="message"
+          placeholder="Message"
+          rows="4"
+        ></textarea>
+
+        <button type="submit" class="sign-up-btn">Send</button>
+      </form>
+
+      <p class="sign-up-privacy-text">
+        By clicking on "Send" button, you agree to our
+        <a href="#" class="privacy-policy-link">Privacy Policy</a>, and allow
+        Promodo to use this information for marketing purposes.
+      </p>
+    </div>
+
+    <div class="photos-container">
+      <div class="signup-visuals photo-small-wrapper">
+         </div>
+
+      <div class="shape-large photo-large-wrapper">
+         </div>
+    </div>
+  </div>
+</section>

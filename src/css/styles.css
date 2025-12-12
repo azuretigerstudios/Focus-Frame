@@ -1,0 +1,72 @@
+@import 'modern-normalize/modern-normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+@import './header-section.css';
+@import './section1.css';
+@import './section2.css';
+@import './section3.css';
+@import './section4.css';
+@import './signup.css';
+@import './footer.css';
+
+:root {
+  /* SENİN VERDİĞİN RENKLER */
+  --black: #121212;   /* Ana Arka Plan */
+  --gray: #1d1d1d;    /* Kartlar / İkincil Alanlar */
+  --brown: #bea69e;   /* Vurgu / Butonlar / Linkler */
+  --white: #ffffff;   /* Yazılar */
+  
+  --text-muted: rgba(255, 255, 255, 0.6);
+  --border-color: rgba(255, 255, 255, 0.1);
+  
+  /* Eğer dashed-bg siyah noktalıysa karanlık modda görünmez. 
+     Görünmesi için opacity düşürülerek kullanılabilir veya kaldırılabilir.
+     Şimdilik kaldırıyorum, düz siyah daha temiz durur. */
+  --bg-image: none; 
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: var(--black);
+  color: var(--white);
+  margin: 0;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+@media (min-width: 375px) { .container { max-width: 375px; } }
+@media (min-width: 768px) { .container { max-width: 768px; padding: 0 32px; } }
+@media (min-width: 1280px) { .container { max-width: 1280px; } }
+
+img { display: block; max-width: 100%; height: auto; }
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+ul { list-style: none; padding: 0; margin: 0; }
+
+/* Ortak Buton Stili (Kahverengi) */
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--brown);
+  color: var(--black); /* Kahverengi üstüne siyah yazı okunur */
+  font-weight: 600;
+  padding: 14px 30px;
+  border-radius: 4px; /* Daha keskin köşeler */
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #fff; /* Hoverda beyaz olsun */
+  color: var(--black);
+}
